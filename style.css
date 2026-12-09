@@ -1,0 +1,213 @@
+:root {
+  --bg: #14161c;
+  --surface: #1e2129;
+  --text: #eceae4;
+  --muted: #a3a6b0;
+  --accent: #e8b04a;
+  --header-height: 72px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding-top: var(--header-height);
+  background: var(--bg);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+}
+
+/* Шапка */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-height);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: rgba(20, 22, 28, 0.95);
+  border-bottom: 1px solid #2c303a;
+}
+
+.logo {
+  color: var(--accent);
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.main-nav a {
+  color: var(--text);
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Вступ */
+.intro {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 24px 24px;
+}
+
+.intro h1 {
+  margin: 0 0 12px;
+  font-size: 2.8rem;
+  line-height: 1.15;
+}
+
+.intro p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+/* Секції жанрів */
+.genre {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  scroll-margin-top: 100px;
+}
+
+.genre h2 {
+  margin: 0 0 24px;
+  font-size: 1.9rem;
+  border-left: 4px solid var(--accent);
+  padding-left: 14px;
+}
+
+/* Flexbox-сітка карток */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.movie-card {
+  width: 300px;
+  padding: 16px;
+  background: var(--surface);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.movie-card h3 {
+  margin: 14px 0 2px;
+  font-size: 1.2rem;
+}
+
+.movie-card p {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.movie-card .year {
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Заглушки постерів (замініть на <img> з папки img/) */
+.poster {
+  height: 180px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #3a4a6b, #1a2238);
+}
+
+.poster-1 { background: linear-gradient(135deg, #2c5364, #0f2027); }
+.poster-2 { background: linear-gradient(135deg, #134e3a, #07140f); }
+.poster-3 { background: linear-gradient(135deg, #4b3f72, #1a1530); }
+.poster-4 { background: linear-gradient(135deg, #3a3a3a, #0c0c0c); }
+.poster-5 { background: linear-gradient(135deg, #b5651d, #4a2205); }
+.poster-6 { background: linear-gradient(135deg, #7a1f1f, #2b0808); }
+.poster-7 { background: linear-gradient(135deg, #c9a227, #6b4e08); }
+.poster-8 { background: linear-gradient(135deg, #2e8b57, #0e3b24); }
+.poster-9 { background: linear-gradient(135deg, #c0553a, #5a1f10); }
+.poster-10 { background: linear-gradient(135deg, #5f6c7b, #20262e); }
+.poster-11 { background: linear-gradient(135deg, #6a8caf, #25374d); }
+.poster-12 { background: linear-gradient(135deg, #3e6b4a, #14261a); }
+
+/* Кнопка «Нагору» */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 900;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: #1a1a1a;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-4px);
+}
+
+/* Футер */
+.site-footer {
+  padding: 32px 24px;
+  text-align: center;
+  color: var(--muted);
+  border-top: 1px solid #2c303a;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .main-nav {
+    gap: 12px;
+    font-size: 0.9rem;
+  }
+
+  .intro h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
