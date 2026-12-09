@@ -138,25 +138,15 @@ body {
   font-weight: bold;
 }
 
-/* Заглушки постерів (замініть на <img> з папки img/) */
+/* Постери */
 .poster {
-  height: 180px;
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
   border-radius: 6px;
-  background: linear-gradient(135deg, #3a4a6b, #1a2238);
+  background: #2c303a;
 }
-
-.poster-1 { background: linear-gradient(135deg, #2c5364, #0f2027); }
-.poster-2 { background: linear-gradient(135deg, #134e3a, #07140f); }
-.poster-3 { background: linear-gradient(135deg, #4b3f72, #1a1530); }
-.poster-4 { background: linear-gradient(135deg, #3a3a3a, #0c0c0c); }
-.poster-5 { background: linear-gradient(135deg, #b5651d, #4a2205); }
-.poster-6 { background: linear-gradient(135deg, #7a1f1f, #2b0808); }
-.poster-7 { background: linear-gradient(135deg, #c9a227, #6b4e08); }
-.poster-8 { background: linear-gradient(135deg, #2e8b57, #0e3b24); }
-.poster-9 { background: linear-gradient(135deg, #c0553a, #5a1f10); }
-.poster-10 { background: linear-gradient(135deg, #5f6c7b, #20262e); }
-.poster-11 { background: linear-gradient(135deg, #6a8caf, #25374d); }
-.poster-12 { background: linear-gradient(135deg, #3e6b4a, #14261a); }
 
 /* Кнопка «Нагору» */
 .back-to-top {
